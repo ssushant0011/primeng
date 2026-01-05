@@ -63,11 +63,11 @@
         "eslint-plugin-prefer-arrow": "^1.2.3",
         "eslint-plugin-prettier": "^4.2.1",
         "fs-extra": "^11.2.0",
-        "glob": "^10.4.2",
+        "glob": "^10.5.0",
         "husky": "^9.1.6",
         "lint-staged": "^12.0.0",
         "ng-packagr": "catalog:angular19",
-        "pnpm": "^9.6.0",
+        "pnpm": "^10.0.0",
         "prettier": "^3.0.0",
         "tsup": "^8.1.0",
         "typescript": "catalog:angular19"
